@@ -8,7 +8,7 @@ A guard for applications built on large language models. It checks what goes in 
 
 ![prompt-injection-guard running in a terminal](docs/screenshot.webp)
 
-### [Try it in your browser](https://hosamdyab.github.io/#try)
+### [Try it in your browser](https://hosamdyab.github.io/lab/)
 
 Paste your own text and see the result. Nothing is sent anywhere: the browser version gives the same answers as this Python version.
 
