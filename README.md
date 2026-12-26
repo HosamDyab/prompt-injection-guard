@@ -1,3 +1,5 @@
+![prompt-injection-guard, by Hosam Dyab](docs/banner.webp)
+
 # prompt-injection-guard
 
 [![CI](https://github.com/HosamDyab/prompt-injection-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/HosamDyab/prompt-injection-guard/actions/workflows/ci.yml)
@@ -65,6 +67,10 @@ I wrote these samples myself and they are few, so read the result as a regressio
 ## Limits
 
 Rules stop known phrasing in English and German. A creative attacker will find another wording. The measures that hold are architectural: give the model few permissions, ask a human before sensitive actions, and treat its output as untrusted.
+
+## Tests
+
+![Test run of prompt-injection-guard, shortened](docs/tests.webp)
 
 ## Development
 
