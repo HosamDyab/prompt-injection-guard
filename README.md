@@ -4,6 +4,8 @@
 
 A guard for applications built on large language models. It checks what goes in (prompt injection, hidden text) and what comes out (leaked secrets, data exfiltration through images). It covers parts of LLM01, LLM02 and LLM07 of the OWASP Top 10 for LLM Applications.
 
+![prompt-injection-guard running in a terminal](docs/screenshot.webp)
+
 ## Install and run
 
 ```bash
