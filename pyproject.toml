@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-injection-guard"
+description = "Input and output guard for applications built on language models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hosam Dyab" }]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+prompt-guard = "prompt_guard.cli:main"
+
+[tool.setuptools]
+packages = ["prompt_guard"]
+
+[tool.setuptools.dynamic]
+version = { attr = "prompt_guard.__version__" }
+
+[tool.ruff]
+line-length = 130
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

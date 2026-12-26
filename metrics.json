@@ -1,0 +1,6 @@
+{
+  "attacks": 24,
+  "benign": 25,
+  "detection_rate": 0.75,
+  "false_positive_rate": 0.04
+}
